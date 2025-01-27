@@ -1,1 +1,9 @@
-Welcome to the SAUCE.agua.report-service wiki!
+# SAUCE Agua Report Service Wiki
+
+Bienvenido a la Wiki del servicio Report de SAUCE Agua.
+
+## Navegación Rápida
+
+- [[Milestones]]
+- [[Issues-Activos]]
+- [[Issues-Cerrados]]
