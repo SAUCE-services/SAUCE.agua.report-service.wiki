@@ -1,9 +1,15 @@
-# SAUCE Agua Report Service Wiki
+# 📋 Wiki del Proyecto Eterea Gateway Service
 
-Bienvenido a la Wiki del servicio Report de SAUCE Agua.
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
-## Navegación Rápida
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
+## ➡️ [Acceder a la Documentación Principal](https://sauce-services.github.io/SAUCE.agua.report-service/)
+
+---
+
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/SAUCE-services/SAUCE.agua.report-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/SAUCE-services/SAUCE.agua.report-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/SAUCE-services/SAUCE.agua.report-service/milestones)**: Ver el progreso de los hitos del proyecto.
